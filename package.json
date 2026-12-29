@@ -1,0 +1,7 @@
+{
+  "name": "recipes",
+  "private": true,
+  "devDependencies": {
+    "sass": "1.77.8"
+  }
+}

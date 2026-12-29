@@ -1,8 +1,13 @@
-all: dist dist/style.css
+all: dist
+
+.PHONY: install
+install:
+	npm ci
 
 .PHONY: dist
 dist:
 	go run ./cmd/build build --route-prefix "/recipes"
+	$(MAKE) dist/style.css
 
 .PHONY: local
 local:
@@ -10,7 +15,7 @@ local:
 	$(MAKE) local/style.css
 
 dist/style.css local/style.css: assets/style/app.sass
-	npx sass $^ $@
+	npx --no-install sass $^ $@
 
 serve:
 	python3 -m http.server -d local
