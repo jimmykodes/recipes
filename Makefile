@@ -1,8 +1,13 @@
-all: dist dist/style.css
+all: dist
+
+.PHONY: install
+install:
+	npm ci
 
 .PHONY: dist
 dist:
 	go run ./cmd/build build --route-prefix "/recipes"
+	$(MAKE) dist/style.css
 
 .PHONY: local
 local:
