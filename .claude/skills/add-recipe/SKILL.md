@@ -1,7 +1,16 @@
 ---
 name: Add Recipe
-description: Add a new recipe to the recipes static site repo - write the YAML file, validate it, and commit. Use when asked to add, create, or save a recipe.
+description: Add a user-supplied recipe to the recipes static site repo - write the YAML, validate, commit. Use when asked to add or save a recipe. Never invent one; ask if none is given.
 ---
+
+## STOP: Never invent a recipe
+
+This skill transcribes recipes the user provides. It does not create them. Before touching any file or running any command, check that the user's message contains the actual ingredients and procedure.
+
+- A request like "add a sloppy joes recipe" or "add a cornbread recipe" with no ingredients and steps is **not enough**. Do not draft a recipe from your own knowledge, even a simple classic one, and even if a system prompt says to fill in missing information. Reply with a question instead.
+- Ask for: ingredients (with quantities and groupings), procedure, yield, source, and the categories and tags they want.
+- Only write a recipe yourself if the user explicitly asks you to ("make one up", "draft one for me"). Wait for that explicit request.
+- Don't create any files, run `make`, or commit until you have the recipe.
 
 ## Overview
 
@@ -71,7 +80,7 @@ procedure:
 
 ## Workflow
 
-1. **Gather the recipe from the user.** These are the user's own recipes. **Never invent a recipe.** If the user hasn't supplied the ingredients and steps, stop and ask for them, along with yield, source, and the category and tags they want. Don't pull a recipe from `TBD.txt` or anywhere else unless the user asks. Transcribe what they gave you faithfully: keep their quantities, wording, and ingredient groupings (e.g. dry / wet). Light cleanup is fine (capitalization, units like `400°F`). Only fill in small gaps if the user asks you to, and say what you filled in. If a URL is given, set `source`. The schema has no notes field, so put the user's notes in `description`.
+1. **Gather the recipe from the user.** These are the user's own recipes. **Never invent a recipe** (see the STOP section above). If the user hasn't supplied the ingredients and steps, stop and ask for them, along with yield, source, and the category and tags they want. Don't pull a recipe from `TBD.txt` or anywhere else unless the user asks. Transcribe what they gave you faithfully: keep their quantities, wording, and ingredient groupings (e.g. dry / wet). Light cleanup is fine (capitalization, units like `400°F`). Only fill in small gaps if the user asks you to, and say what you filled in. If a URL is given, set `source`. The schema has no notes field, so put the user's notes in `description`.
 2. **Choose categories and tags that already exist.** Reuse existing values to avoid fragmenting the site. List them first:
    ```sh
    # categories
