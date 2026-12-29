@@ -1,0 +1,45 @@
+title: Sloppy Joes
+category:
+  - beef
+  - sandwiches
+tags:
+  - beef
+  - sandwich
+description: Add the worcestershire and mustard near the end of cooking to preserve their flavor, since simmering too long will blunt them. Serve over open face hamburger buns or cornbread.
+ingredients:
+  - name: Meat and Vegetables
+    items:
+      - 1 - 1.5 lb ground beef
+      - 1/2 bell pepper (diced)
+      - 1/2 yellow onion (diced)
+      - 2 Tbsp roasted garlic (or 4 fresh cloves)
+  - name: Sauce
+    items:
+      - 8 oz tomato sauce
+      - 3 Tbsp tomato paste
+      - 3 Tbsp brown sugar
+      - 1 Tbsp apple cider vinegar
+      - 1 Tbsp worcestershire sauce
+      - 1 tsp yellow mustard
+      - 1 tsp chili powder
+      - pinch allspice
+      - pinch ground clove
+      - up to 1/4 cup water (if needed to deglaze)
+procedure:
+  - name: Cook the Base
+    items:
+      - Saute ground beef until no longer pink, then push to the side of the pan
+      - Saute bell pepper and onion until softened
+      - Saute tomato paste until slightly browned
+      - If using fresh garlic, saute until fragrant, about 30 seconds
+  - name: Make the Sauce
+    items:
+      - Add tomato sauce and scrape up the browned bits
+      - Add up to 1/4 cup water if extra liquid is needed to deglaze the pan
+      - Add spices, brown sugar, and cider vinegar
+      - Simmer until thickened
+      - Near completion, add worcestershire and mustard, plus roasted garlic if using
+      - Simmer until ready to serve
+  - name: Serve
+    items:
+      - Serve over open face hamburger buns or cornbread
