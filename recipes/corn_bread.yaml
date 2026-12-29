@@ -1,0 +1,39 @@
+title: Corn Bread
+category:
+  - baking
+  - sides
+tags:
+  - baking
+  - side
+description: If using polenta instead of cornmeal, soak the polenta in the milk for 10-15 minutes so the larger grains soften some before baking.
+ingredients:
+  - name: Dry
+    items:
+      - 1 cup AP flour
+      - 1 cup cornmeal (or polenta - see description)
+      - 1 Tbsp baking powder
+      - 1 tsp kosher salt
+  - name: Wet
+    items:
+      - 1/3 cup white sugar
+      - 1 cup milk
+      - 1/3 cup neutral oil
+      - 1 large egg
+  - name: Other
+    items:
+      - 1 Tbsp butter for pan
+procedure:
+  - name: Make the Batter
+    items:
+      - Preheat oven and 10" cast iron pan to 400°F
+      - Combine all dry ingredients
+      - Combine all wet ingredients
+      - Add wet to dry
+      - Combine to batter
+  - name: Bake
+    items:
+      - Melt 1 Tbsp butter into hot cast iron
+      - Add batter
+      - Put back in oven for 20-25 minutes until a knife inserted comes away clean
+      - Flip out of cast iron to cool on a rack
+      - Slice and serve with butter and honey
