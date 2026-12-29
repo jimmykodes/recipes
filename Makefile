@@ -10,7 +10,7 @@ local:
 	$(MAKE) local/style.css
 
 dist/style.css local/style.css: assets/style/app.sass
-	npx sass $^ $@
+	npx --no-install sass $^ $@
 
 serve:
 	python3 -m http.server -d local
